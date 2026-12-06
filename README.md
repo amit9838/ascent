@@ -6,7 +6,7 @@
 
 Ascent turns DSA practice into a habit — 250 hand-picked problems, daily goals that keep you honest, and friends to race on the leaderboard. Free forever, private by default, works offline.
 
-[![Live Demo](https://img.shields.io/badge/▶_Try_it_live-brightgreen.svg)](https://amit9838.github.io/ascent/)
+[![Live Demo](https://img.shields.io/badge/▶_Try_it_live-brightgreen.svg)](https://ascent.aquilox.com/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
 [![Tailwind](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
@@ -135,7 +135,7 @@ Problems are indexed from [workat.tech](https://workat.tech/problem-solving/prac
 
 <div align="center">
 
-**[▶ Try Ascent live](https://amit9838.github.io/ascent/)** · [Contributing](./CONTRIBUTING.md) · [Issues](https://github.com/amit9838/ascent/issues)
+**[▶ Try Ascent live](https://ascent.aquilox.com/)** · [Contributing](./CONTRIBUTING.md) · [Issues](https://github.com/amit9838/ascent/issues)
 
 Built with React · Vite · Tailwind CSS · Firebase
 
